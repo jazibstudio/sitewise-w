@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nomad & Co. — Coffee, pastries, and a place to sit a while</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Fraunces:ital,opsz@1,9..144&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#F7EFE4;
+    --coffee:#3B2A20;
+    --rust:#C1622D;
+    --olive:#6E7658;
+    --line:#E4D6C2;
+    --card:#FFFBF4;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--cream); color:var(--coffee); font-family:'Inter',sans-serif; line-height:1.55;}
+  h1,h2,h3{font-family:'Fraunces',serif; font-weight:600; letter-spacing:-0.01em; line-height:1.1;}
+  a{color:inherit;}
+  .wrap{max-width:1040px; margin:0 auto; padding:0 26px;}
+  nav{position:sticky; top:0; background:rgba(247,239,228,0.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); z-index:20;}
+  nav .wrap{display:flex; align-items:center; justify-content:space-between; height:66px;}
+  .logo{font-family:'Fraunces',serif; font-weight:700; font-size:19px;}
+  .logo span{color:var(--rust);}
+  .navlinks{display:flex; gap:28px; font-size:14px; font-weight:500;}
+  .navlinks a{text-decoration:none; opacity:0.75;}
+  @media (max-width:680px){.navlinks{display:none;}}
+  .btn{background:var(--rust); color:#fff; padding:10px 20px; border-radius:30px; font-weight:600; font-size:13.5px; text-decoration:none; display:inline-block;}
+  header.hero{padding:80px 0 60px; text-align:center;}
+  .eyebrow{font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:var(--rust); font-weight:600;}
+  header.hero h1{font-size:clamp(36px,6vw,58px); margin:16px auto 18px; max-width:16ch;}
+  header.hero h1 i{color:var(--rust); font-style:italic;}
+  header.hero p{max-width:44ch; margin:0 auto 30px; font-size:17px; color:#5B4A3C;}
+  .hero-shape{width:100%; height:220px; border-radius:16px; background:linear-gradient(135deg,var(--rust),var(--olive)); margin-top:36px; display:flex; align-items:center; justify-content:center; color:#fff; font-family:'Fraunces',serif; font-size:15px; letter-spacing:0.04em; opacity:0.92;}
+  section{padding:70px 0;}
+  .section-head{text-align:center; margin-bottom:42px;}
+  .section-head h2{font-size:clamp(26px,4vw,34px);}
+  .menu-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px 40px;}
+  @media (max-width:680px){.menu-grid{grid-template-columns:1fr;}}
+  .menu-item{display:flex; justify-content:space-between; gap:14px; padding:14px 0; border-bottom:1px dashed var(--line);}
+  .menu-item .name{font-weight:600; font-size:15px;}
+  .menu-item .desc{font-size:13px; color:#8A7863; margin-top:2px;}
+  .menu-item .price{font-family:'Fraunces',serif; font-weight:600; white-space:nowrap;}
+  .about{background:var(--card); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .about-grid{display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center;}
+  @media (max-width:800px){.about-grid{grid-template-columns:1fr;}}
+  .about-shape{height:260px; border-radius:14px; background:linear-gradient(160deg,var(--olive),var(--coffee)); opacity:0.85;}
+  .hours{display:flex; flex-direction:column; gap:8px; margin-top:20px; font-size:14px;}
+  .hours div{display:flex; justify-content:space-between; max-width:280px; border-bottom:1px solid var(--line); padding-bottom:6px;}
+  footer{padding:34px 0; text-align:center; font-size:12.5px; color:#8A7863;}
+  footer a{color:var(--rust); text-decoration:none; font-weight:600;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">Nomad <span>&</span> Co.</div>
+    <div class="navlinks">
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+    </div>
+    <a class="btn" href="#visit">Find us</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Neighborhood coffee house</span>
+    <h1>Slow mornings, <i>good coffee</i>, and no rush to leave.</h1>
+    <p>Small-batch roasts, fresh pastries daily, and a corner table with your name on it.</p>
+    <a class="btn" href="#menu">See the menu</a>
+    <div class="hero-shape">Open daily · 7am – 6pm</div>
+  </div>
+</header>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">On the menu</span>
+      <h2>A few of our regulars' favorites</h2>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-item"><div><div class="name">Flat White</div><div class="desc">Double shot, steamed milk</div></div><div class="price">1.400 BD</div></div>
+      <div class="menu-item"><div><div class="name">Pour Over</div><div class="desc">Rotating single-origin</div></div><div class="price">1.800 BD</div></div>
+      <div class="menu-item"><div><div class="name">Cardamom Bun</div><div class="desc">Baked fresh each morning</div></div><div class="price">1.200 BD</div></div>
+      <div class="menu-item"><div><div class="name">Pistachio Croissant</div><div class="desc">Flaky, not too sweet</div></div><div class="price">1.500 BD</div></div>
+      <div class="menu-item"><div><div class="name">Iced Spanish Latte</div><div class="desc">Condensed milk, espresso</div></div><div class="price">1.600 BD</div></div>
+      <div class="menu-item"><div><div class="name">Shakshuka</div><div class="desc">Weekend brunch special</div></div><div class="price">2.400 BD</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-shape"></div>
+    <div>
+      <span class="eyebrow">Our story</span>
+      <h2 style="font-size:28px; margin:10px 0 14px;">Started with one espresso machine and a folding table.</h2>
+      <p style="color:#5B4A3C; font-size:15px;">Nomad & Co. opened as a weekend pop-up before finding its home on the corner. Everything's still made the same way — small batches, no shortcuts, regulars greeted by name.</p>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Come by</span>
+      <h2>Find us</h2>
+    </div>
+    <div style="max-width:420px; margin:0 auto; text-align:center;">
+      <p style="color:#5B4A3C;">Block 338, Road 1705, Manama</p>
+      <div class="hours">
+        <div><span>Mon – Thu</span><span>7:00 – 20:00</span></div>
+        <div><span>Fri – Sat</span><span>7:00 – 22:00</span></div>
+        <div><span>Sunday</span><span>8:00 – 18:00</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Concept site built to demonstrate design range — not a real business.
+  <br>Site design by <a href="../index.html">Sitewise</a>
+</footer>
+
+</body>
+</html>

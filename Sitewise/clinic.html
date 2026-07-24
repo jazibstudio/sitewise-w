@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bayan Family Clinic — Book without a phone call</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F4F7F6;
+    --ink:#16302E;
+    --teal:#1F6E63;
+    --teal-dim:#E4F0EC;
+    --line:#D9E3E0;
+    --card:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--paper); color:var(--ink); font-family:'Inter',sans-serif; line-height:1.6;}
+  h1,h2,h3{font-family:'Source Serif 4',serif; font-weight:600; letter-spacing:-0.01em; line-height:1.15;}
+  a{color:inherit;}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 26px;}
+  nav{position:sticky; top:0; background:rgba(244,247,246,0.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--line); z-index:20;}
+  nav .wrap{display:flex; align-items:center; justify-content:space-between; height:70px;}
+  .logo{font-family:'Source Serif 4',serif; font-weight:600; font-size:19px;}
+  .logo span{color:var(--teal);}
+  .navlinks{display:flex; gap:30px; font-size:14px; font-weight:500;}
+  .navlinks a{text-decoration:none; opacity:0.75;}
+  @media (max-width:700px){.navlinks{display:none;}}
+  .btn{background:var(--teal); color:#fff; padding:11px 22px; border-radius:6px; font-weight:600; font-size:14px; text-decoration:none; display:inline-block;}
+  .btn-outline{border:1px solid var(--line); padding:11px 22px; border-radius:6px; font-weight:600; font-size:14px; text-decoration:none; display:inline-block;}
+  header.hero{padding:76px 0 56px;}
+  .hero-grid{display:grid; grid-template-columns:1.1fr 1fr; gap:48px; align-items:center;}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr;}}
+  .eyebrow{font-size:12.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--teal); font-weight:600;}
+  header.hero h1{font-size:clamp(30px,4.4vw,44px); margin:14px 0 16px;}
+  header.hero p{max-width:44ch; color:#43564F; font-size:16px; margin-bottom:26px;}
+  .hero-actions{display:flex; gap:12px; flex-wrap:wrap;}
+  .hero-card{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:24px; box-shadow:0 20px 40px -30px rgba(22,48,46,0.4);}
+  .avail-row{display:flex; justify-content:space-between; padding:10px 0; border-top:1px solid var(--line); font-size:13.5px;}
+  .avail-row:first-child{border-top:none;}
+  .avail-row .slot{color:var(--teal); font-weight:600;}
+  section{padding:64px 0;}
+  section.alt{background:var(--card); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .section-head{max-width:520px; margin-bottom:38px;}
+  .section-head h2{font-size:clamp(24px,3.2vw,32px); margin-top:8px;}
+  .services{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  @media (max-width:800px){.services{grid-template-columns:1fr;}}
+  .svc-card{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:22px;}
+  .svc-card .mark{width:34px; height:34px; border-radius:8px; background:var(--teal-dim); color:var(--teal); display:flex; align-items:center; justify-content:center; font-weight:700; font-family:'Source Serif 4',serif; margin-bottom:14px;}
+  .svc-card h3{font-size:16px; font-family:'Inter',sans-serif; font-weight:600; margin-bottom:6px;}
+  .svc-card p{font-size:13.5px; color:#5C6E68;}
+  .doctors{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  @media (max-width:800px){.doctors{grid-template-columns:1fr;}}
+  .doc-card{text-align:center;}
+  .doc-avatar{width:76px; height:76px; border-radius:50%; margin:0 auto 14px; background:linear-gradient(135deg,var(--teal),#8CB7AE);}
+  .doc-card h3{font-size:15.5px; font-family:'Inter',sans-serif; font-weight:600;}
+  .doc-card p{font-size:13px; color:#5C6E68; margin-top:3px;}
+  footer{padding:34px 0; text-align:center; font-size:12.5px; color:#5C6E68;}
+  footer a{color:var(--teal); text-decoration:none; font-weight:600;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">Bayan <span>Family Clinic</span></div>
+    <div class="navlinks">
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#book">Book</a>
+    </div>
+    <a class="btn" href="#book">Book appointment</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Family & general medicine</span>
+      <h1>Healthcare that doesn't make you wait on hold.</h1>
+      <p>Same-week appointments, a doctor who remembers your history, and a booking page that works at 11pm.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#book">Book appointment</a>
+        <a class="btn-outline" href="#services">See services</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div style="font-size:12.5px; font-weight:600; color:#5C6E68; margin-bottom:10px;">NEXT AVAILABLE</div>
+      <div class="avail-row"><span>Today</span><span class="slot">4:30 PM</span></div>
+      <div class="avail-row"><span>Tomorrow</span><span class="slot">9:00 AM</span></div>
+      <div class="avail-row"><span>Tomorrow</span><span class="slot">2:15 PM</span></div>
+      <div class="avail-row"><span>Thursday</span><span class="slot">10:45 AM</span></div>
+    </div>
+  </div>
+</header>
+
+<section class="alt" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">What we treat</span>
+      <h2>General & family care, under one roof</h2>
+    </div>
+    <div class="services">
+      <div class="svc-card"><div class="mark">01</div><h3>General consultation</h3><p>Check-ups, referrals, and ongoing care for the whole family.</p></div>
+      <div class="svc-card"><div class="mark">02</div><h3>Pediatric care</h3><p>Vaccinations, growth checks, and a calm room for nervous kids.</p></div>
+      <div class="svc-card"><div class="mark">03</div><h3>Chronic condition management</h3><p>Diabetes, hypertension, and other ongoing conditions, monitored closely.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="doctors">
+  <div class="wrap">
+    <div class="section-head" style="margin:0 auto 38px; text-align:center;">
+      <span class="eyebrow">Our team</span>
+      <h2>Doctors who take the time</h2>
+    </div>
+    <div class="doctors">
+      <div class="doc-card"><div class="doc-avatar"></div><h3>Dr. Layla Hassan</h3><p>General Practice</p></div>
+      <div class="doc-card"><div class="doc-avatar"></div><h3>Dr. Omar Fakhro</h3><p>Family Medicine</p></div>
+      <div class="doc-card"><div class="doc-avatar"></div><h3>Dr. Reem Al-Sayed</h3><p>Pediatrics</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="book">
+  <div class="wrap" style="text-align:center; max-width:560px;">
+    <span class="eyebrow">Ready when you are</span>
+    <h2 style="font-size:28px; margin:12px 0 16px;">Book your visit in under a minute</h2>
+    <p style="color:#5C6E68; margin-bottom:24px;">No account needed — pick a time, confirm your details, done.</p>
+    <a class="btn" href="#">Book appointment</a>
+  </div>
+</section>
+
+<footer>
+  Concept site built to demonstrate design range — not a real business.
+  <br>Site design by <a href="../index.html">Sitewise</a>
+</footer>
+
+</body>
+</html>

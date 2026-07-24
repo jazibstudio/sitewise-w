@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al-Noor Trading Co. — Industrial parts, delivered on schedule</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --steel:#12181F;
+    --steel-2:#1B232C;
+    --amber:#E8A33D;
+    --paper:#F2F1ED;
+    --line:#2B3541;
+    --line-light:#DEDCD3;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--paper); color:var(--steel); font-family:'Inter',sans-serif; line-height:1.55;}
+  h1,h2,h3{font-family:'Archivo',sans-serif; font-weight:700; letter-spacing:-0.01em; line-height:1.1;}
+  a{color:inherit;}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 26px;}
+  .mono{font-family:'JetBrains Mono',monospace;}
+  nav{background:var(--steel); color:#fff; position:sticky; top:0; z-index:20;}
+  nav .wrap{display:flex; align-items:center; justify-content:space-between; height:64px;}
+  .logo{font-family:'Archivo',sans-serif; font-weight:800; font-size:17px; letter-spacing:0.01em;}
+  .logo span{color:var(--amber);}
+  .navlinks{display:flex; gap:26px; font-size:13.5px; font-weight:500;}
+  .navlinks a{text-decoration:none; color:#C9CDD3;}
+  @media (max-width:720px){.navlinks{display:none;}}
+  .btn{background:var(--amber); color:var(--steel); padding:11px 20px; border-radius:3px; font-weight:700; font-size:13.5px; text-decoration:none; display:inline-block;}
+  .btn-outline{border:1px solid #3A4552; color:#fff; padding:11px 20px; border-radius:3px; font-weight:600; font-size:13.5px; text-decoration:none; display:inline-block;}
+
+  header.hero{background:var(--steel); color:#fff; padding:70px 0 60px;}
+  .hero-grid{display:grid; grid-template-columns:1.15fr 1fr; gap:44px; align-items:center;}
+  @media (max-width:860px){.hero-grid{grid-template-columns:1fr;}}
+  .eyebrow{font-size:12px; letter-spacing:0.1em; text-transform:uppercase; color:var(--amber); font-weight:600;}
+  header.hero h1{font-size:clamp(30px,4.2vw,44px); color:#fff; margin:14px 0 16px;}
+  header.hero p{color:#B7BCC4; max-width:44ch; margin-bottom:26px; font-size:15.5px;}
+  .hero-actions{display:flex; gap:12px; flex-wrap:wrap;}
+  .stat-panel{background:var(--steel-2); border:1px solid var(--line); border-radius:8px; padding:22px;}
+  .stat-row{display:flex; justify-content:space-between; padding:12px 0; border-top:1px solid var(--line); font-size:13.5px; color:#C9CDD3;}
+  .stat-row:first-child{border-top:none;}
+  .stat-row b{color:#fff; font-family:'JetBrains Mono',monospace; font-weight:500;}
+
+  section{padding:64px 0;}
+  section.alt{background:#fff; border-top:1px solid var(--line-light); border-bottom:1px solid var(--line-light);}
+  .section-head{max-width:520px; margin-bottom:38px;}
+  .section-head h2{font-size:clamp(24px,3.2vw,32px); margin-top:8px;}
+
+  .cats{display:grid; grid-template-columns:repeat(4,1fr); gap:16px;}
+  @media (max-width:900px){.cats{grid-template-columns:repeat(2,1fr);}}
+  .cat-card{background:#fff; border:1px solid var(--line-light); border-radius:6px; padding:20px 18px;}
+  .cat-card .code{font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--amber); font-weight:600;}
+  .cat-card h3{font-size:15px; font-family:'Inter',sans-serif; font-weight:600; margin-top:8px;}
+  .cat-card p{font-size:12.5px; color:#5B6470; margin-top:5px;}
+
+  .certs{display:flex; gap:14px; flex-wrap:wrap;}
+  .cert-chip{border:1px solid var(--line-light); border-radius:20px; padding:9px 16px; font-size:12.5px; font-family:'JetBrains Mono',monospace; color:#3A4149;}
+
+  .quote-panel{background:var(--steel); color:#fff; border-radius:10px; padding:40px; text-align:center;}
+  .quote-panel h2{color:#fff; font-size:26px; margin-bottom:12px;}
+  .quote-panel p{color:#B7BCC4; margin-bottom:22px;}
+
+  footer{padding:34px 0; text-align:center; font-size:12.5px; color:#5B6470;}
+  footer a{color:var(--steel); text-decoration:none; font-weight:600;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">AL-NOOR <span>TRADING CO.</span></div>
+    <div class="navlinks">
+      <a href="#catalog">Catalog</a>
+      <a href="#certs">Certifications</a>
+      <a href="#quote">Get a quote</a>
+    </div>
+    <a class="btn" href="#quote">Request a quote</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Industrial parts & fittings</span>
+      <h1>Industrial parts, delivered on schedule.</h1>
+      <p>Certified suppliers, in-stock inventory, and a quote turnaround measured in hours, not weeks — trusted by contractors across the Gulf.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#quote">Request a quote</a>
+        <a class="btn-outline" href="#catalog">View catalog</a>
+      </div>
+    </div>
+    <div class="stat-panel">
+      <div class="stat-row"><span>Years operating</span><b>14</b></div>
+      <div class="stat-row"><span>SKUs in stock</span><b>3,200+</b></div>
+      <div class="stat-row"><span>Avg. quote turnaround</span><b>4 hrs</b></div>
+      <div class="stat-row"><span>Active contractor accounts</span><b>180+</b></div>
+    </div>
+  </div>
+</header>
+
+<section class="alt" id="catalog">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Catalog</span>
+      <h2>Core product categories</h2>
+    </div>
+    <div class="cats">
+      <div class="cat-card"><div class="code">CAT-01</div><h3>Pipe fittings</h3><p>Carbon & stainless, all standard schedules</p></div>
+      <div class="cat-card"><div class="code">CAT-02</div><h3>Valves & actuators</h3><p>Ball, gate, check — manual & automated</p></div>
+      <div class="cat-card"><div class="code">CAT-03</div><h3>Fasteners</h3><p>Bolts, studs, gaskets to spec</p></div>
+      <div class="cat-card"><div class="code">CAT-04</div><h3>Safety equipment</h3><p>PPE and site safety hardware</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="certs">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Why contractors trust us</span>
+      <h2>Certified, on record, and easy to verify</h2>
+    </div>
+    <div class="certs">
+      <span class="cert-chip">ISO 9001:2015</span>
+      <span class="cert-chip">API SPEC Q1</span>
+      <span class="cert-chip">Registered Aramco vendor</span>
+      <span class="cert-chip">NACE certified staff</span>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="quote">
+  <div class="wrap">
+    <div class="quote-panel">
+      <h2>Need a quote fast?</h2>
+      <p>Send us your parts list — most quotes go out same day.</p>
+      <a class="btn" href="#">Request a quote</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Concept site built to demonstrate design range — not a real business.
+  <br>Site design by <a href="../index.html">Sitewise</a>
+</footer>
+
+</body>
+</html>
